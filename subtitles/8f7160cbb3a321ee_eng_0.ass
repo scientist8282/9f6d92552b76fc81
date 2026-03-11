@@ -1,0 +1,371 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.42,0:00:03.70,Default,,0,0,0,,Water...
+Dialogue: 0,0:00:04.50,0:00:06.18,Default,,0,0,0,,Earth...
+Dialogue: 0,0:00:06.38,0:00:07.86,Default,,0,0,0,,Fire...
+Dialogue: 0,0:00:08.34,0:00:09.86,Default,,0,0,0,,Air.
+Dialogue: 0,0:00:10.62,0:00:13.98,Default,,0,0,0,,Long ago, the four nations lived\Ntogether in harmony.
+Dialogue: 0,0:00:14.46,0:00:18.70,Default,,0,0,0,,Then everything changed\Nwhen the Fire Nation attacked.
+Dialogue: 0,0:00:18.78,0:00:22.22,Default,,0,0,0,,Only the Avatar, master of all\Nfour elements, could stop them.
+Dialogue: 0,0:00:22.30,0:00:26.26,Default,,0,0,0,,But when the world needed him most,\Nhe vanished.
+Dialogue: 0,0:00:26.34,0:00:29.42,Default,,0,0,0,,100 years passed and my brother\Nand I discovered the new Avatar.
+Dialogue: 0,0:00:29.50,0:00:31.42,Default,,0,0,0,,An airbender named Aang.
+Dialogue: 0,0:00:31.50,0:00:33.78,Default,,0,0,0,,And although his airbending\Nskills are great,
+Dialogue: 0,0:00:33.86,0:00:36.14,Default,,0,0,0,,he has a lot to learn before\Nhe's ready to save anyone.
+Dialogue: 0,0:00:36.22,0:00:37.22,Default,,0,0,0,,Oof!
+Dialogue: 0,0:00:37.30,0:00:40.62,Default,,0,0,0,,But I believe Aang can save the world.
+Dialogue: 0,0:00:48.66,0:00:50.34,Default,,0,0,0,,So what's the new plan?
+Dialogue: 0,0:00:50.42,0:00:52.82,Default,,0,0,0,,The new plan is the old plan.
+Dialogue: 0,0:00:52.90,0:00:54.58,Default,,0,0,0,,You just need to master all four elements
+Dialogue: 0,0:00:54.66,0:00:56.86,Default,,0,0,0,,and confront the Fire Lord\Nbefore the comet comes.
+Dialogue: 0,0:00:56.94,0:00:59.18,Default,,0,0,0,,Where am I supposed to get\Na firebending teacher?
+Dialogue: 0,0:00:59.46,0:01:00.58,Default,,0,0,0,,Hello.
+Dialogue: 0,0:01:00.66,0:01:01.94,Default,,0,0,0,,Zuko here.
+Dialogue: 0,0:01:02.02,0:01:05.78,Default,,0,0,0,,I think it's time I joined your group\Nand taught the Avatar firebending.
+Dialogue: 0,0:01:06.18,0:01:10.06,Default,,0,0,0,,And I know my destiny is to help you\Nrestore balance to the world.
+Dialogue: 0,0:01:10.54,0:01:13.38,Default,,0,0,0,,I think you are supposed to be\Nmy firebending teacher.
+Dialogue: 0,0:01:21.30,0:01:24.78,Default,,0,0,0,,I know you're nervous,\Nbut remember, firebending
+Dialogue: 0,0:01:24.86,0:01:27.38,Default,,0,0,0,,in and of itself is not something to fear.
+Dialogue: 0,0:01:29.26,0:01:30.22,Default,,0,0,0,,Okay.
+Dialogue: 0,0:01:30.30,0:01:31.46,Default,,0,0,0,,Not something to fear.
+Dialogue: 0,0:01:31.54,0:01:33.30,Default,,0,0,0,,But if you don't respect it
+Dialogue: 0,0:01:33.38,0:01:36.02,Default,,0,0,0,,it'll chew you up and spit you out\Nlike an angry komodo rhino.
+Dialogue: 0,0:01:37.46,0:01:38.86,Default,,0,0,0,,Now, show me what you've got.
+Dialogue: 0,0:01:38.94,0:01:41.06,Default,,0,0,0,,Any amount of fire you can make.
+Dialogue: 0,0:01:47.74,0:01:49.86,Default,,0,0,0,,Maybe I need a little more instruction.
+Dialogue: 0,0:01:49.94,0:01:51.98,Default,,0,0,0,,Perhaps a demonstration?
+Dialogue: 0,0:01:52.06,0:01:53.54,Default,,0,0,0,,Good idea
+Dialogue: 0,0:01:53.62,0:01:55.22,Default,,0,0,0,,You might want to take\Na couple steps back.
+Dialogue: 0,0:02:01.74,0:02:03.10,Default,,0,0,0,,What was that?
+Dialogue: 0,0:02:03.18,0:02:04.94,Default,,0,0,0,,That was the worst\Nfirebending I've ever seen.
+Dialogue: 0,0:02:05.74,0:02:07.70,Default,,0,0,0,,I thought it was nice.
+Dialogue: 0,0:02:12.62,0:02:14.34,Default,,0,0,0,,Why is this happening?
+Dialogue: 0,0:02:14.42,0:02:16.42,Default,,0,0,0,,Maybe it's the altitude.
+Dialogue: 0,0:02:16.58,0:02:18.78,Default,,0,0,0,,Yeah, could be.
+Dialogue: 0,0:02:27.98,0:02:30.70,Default,,0,0,0,,Just breathe, and...
+Dialogue: 0,0:02:31.50,0:02:33.54,Default,,0,0,0,,That one kind of felt hot.
+Dialogue: 0,0:02:33.66,0:02:35.02,Default,,0,0,0,,Don't patronize me.
+Dialogue: 0,0:02:35.10,0:02:36.30,Default,,0,0,0,,You know what it's supposed to look like.
+Dialogue: 0,0:02:36.38,0:02:37.74,Default,,0,0,0,,Sorry, Sifu hotman.
+Dialogue: 0,0:02:37.82,0:02:39.50,Default,,0,0,0,,And stop calling me that.
+Dialogue: 0,0:02:42.82,0:02:44.02,Default,,0,0,0,,Hey, jerks.
+Dialogue: 0,0:02:44.10,0:02:47.26,Default,,0,0,0,,Mind if I watch you two jerks\Ndo your jerk bending?
+Dialogue: 0,0:02:47.82,0:02:49.46,Default,,0,0,0,,Get out of here.
+Dialogue: 0,0:02:49.54,0:02:50.94,Default,,0,0,0,,Okay, take it easy.
+Dialogue: 0,0:02:51.02,0:02:52.14,Default,,0,0,0,,I was just kidding around.
+Dialogue: 0,0:02:53.54,0:02:54.86,Default,,0,0,0,,Jerk bending.
+Dialogue: 0,0:02:54.94,0:02:56.26,Default,,0,0,0,,Still got it.
+Dialogue: 0,0:03:07.38,0:03:08.74,Default,,0,0,0,,Listen, everybody.
+Dialogue: 0,0:03:08.82,0:03:10.78,Default,,0,0,0,,I've got some pretty bad news.
+Dialogue: 0,0:03:10.86,0:03:12.30,Default,,0,0,0,,I've lost my stuff.
+Dialogue: 0,0:03:12.42,0:03:13.58,Default,,0,0,0,,Don't look at me.
+Dialogue: 0,0:03:13.66,0:03:15.38,Default,,0,0,0,,I didn't touch your stuff.
+Dialogue: 0,0:03:15.94,0:03:17.70,Default,,0,0,0,,I'm talking about my firebending.
+Dialogue: 0,0:03:18.18,0:03:19.54,Default,,0,0,0,,It's gone.
+Dialogue: 0,0:03:22.74,0:03:23.90,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:03:23.98,0:03:25.42,Default,,0,0,0,,I'm just laughing at the irony.
+Dialogue: 0,0:03:25.50,0:03:27.18,Default,,0,0,0,,You know, how it would've been nice for us
+Dialogue: 0,0:03:27.26,0:03:29.26,Default,,0,0,0,,if you'd lost your firebending\Na long time ago?
+Dialogue: 0,0:03:29.38,0:03:30.78,Default,,0,0,0,,Well, it's not lost.
+Dialogue: 0,0:03:30.86,0:03:33.30,Default,,0,0,0,,It's just weaker for some reason.
+Dialogue: 0,0:03:33.38,0:03:35.50,Default,,0,0,0,,Maybe you're just not as good\Nas you think you are.
+Dialogue: 0,0:03:36.38,0:03:37.74,Default,,0,0,0,,Ouch.
+Dialogue: 0,0:03:39.82,0:03:41.98,Default,,0,0,0,,I bet it's because I changed sides.
+Dialogue: 0,0:03:42.14,0:03:43.58,Default,,0,0,0,,That's ridiculous.
+Dialogue: 0,0:03:43.78,0:03:44.98,Default,,0,0,0,,I don't know.
+Dialogue: 0,0:03:45.22,0:03:46.86,Default,,0,0,0,,Maybe it isn't.
+Dialogue: 0,0:03:46.94,0:03:48.90,Default,,0,0,0,,Maybe your firebending comes from rage
+Dialogue: 0,0:03:48.98,0:03:52.18,Default,,0,0,0,,and you just don't have enough anger\Nto fuel it the way you used to.
+Dialogue: 0,0:03:52.26,0:03:55.58,Default,,0,0,0,,So all we need to do is make Zuko angry.
+Dialogue: 0,0:03:55.66,0:03:56.90,Default,,0,0,0,,Easy enough.
+Dialogue: 0,0:04:00.10,0:04:01.34,Default,,0,0,0,,Okay, cut it out!
+Dialogue: 0,0:04:01.42,0:04:02.42,Default,,0,0,0,,Look.
+Dialogue: 0,0:04:02.50,0:04:05.98,Default,,0,0,0,,Even if you're right, I don't want to rely\Non hate and anger anymore.
+Dialogue: 0,0:04:06.26,0:04:07.70,Default,,0,0,0,,There has to be another way.
+Dialogue: 0,0:04:07.78,0:04:11.10,Default,,0,0,0,,You're gonna need to learn to draw\Nyour firebending from a different source.
+Dialogue: 0,0:04:11.18,0:04:13.62,Default,,0,0,0,,I recommend the original source.
+Dialogue: 0,0:04:13.70,0:04:15.38,Default,,0,0,0,,How's he supposed to do that?
+Dialogue: 0,0:04:15.46,0:04:16.82,Default,,0,0,0,,By jumping into a volcano?
+Dialogue: 0,0:04:16.90,0:04:18.34,Default,,0,0,0,,No.
+Dialogue: 0,0:04:18.42,0:04:22.14,Default,,0,0,0,,Zuko needs to go back to whatever\Nthe source of firebending is.
+Dialogue: 0,0:04:22.22,0:04:24.50,Default,,0,0,0,,So is it jumping into a volcano?
+Dialogue: 0,0:04:24.58,0:04:25.86,Default,,0,0,0,,I don't know.
+Dialogue: 0,0:04:25.94,0:04:28.54,Default,,0,0,0,,For earthbending, the original benders\Nwere badgermoles.
+Dialogue: 0,0:04:28.62,0:04:32.66,Default,,0,0,0,,One day, when I was little,\NI ran away and hid in a cave.
+Dialogue: 0,0:04:36.50,0:04:37.90,Default,,0,0,0,,That's where I met them.
+Dialogue: 0,0:04:47.94,0:04:51.78,Default,,0,0,0,,They were blind, just like me, so we\Nunderstood each other.
+Dialogue: 0,0:04:51.86,0:04:55.82,Default,,0,0,0,,I was able to learn earthbending,\Nnot just as a martial art
+Dialogue: 0,0:04:55.90,0:04:58.18,Default,,0,0,0,,but as an extension of my senses.
+Dialogue: 0,0:04:58.46,0:05:02.90,Default,,0,0,0,,For them, the original earthbenders,\Nit wasn't just about fighting.
+Dialogue: 0,0:05:03.30,0:05:06.46,Default,,0,0,0,,It was their way of interacting\Nwith the world.
+Dialogue: 0,0:05:07.98,0:05:09.66,Default,,0,0,0,,That's amazing, Toph.
+Dialogue: 0,0:05:09.94,0:05:13.38,Default,,0,0,0,,I learned from the monks, but the\Noriginal airbenders were the sky bison.
+Dialogue: 0,0:05:13.78,0:05:16.34,Default,,0,0,0,,Maybe you can give me\Na lesson sometime, buddy.
+Dialogue: 0,0:05:17.66,0:05:19.54,Default,,0,0,0,,Well, this doesn't help me.
+Dialogue: 0,0:05:19.62,0:05:22.90,Default,,0,0,0,,The original firebenders\Nwere the dragons and they're extinct.
+Dialogue: 0,0:05:22.98,0:05:24.26,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:05:24.34,0:05:27.66,Default,,0,0,0,,Roku had a dragon, and there were\Nplenty of dragons when I was a kid.
+Dialogue: 0,0:05:27.74,0:05:29.54,Default,,0,0,0,,Well, they aren't around anymore, okay?
+Dialogue: 0,0:05:29.62,0:05:30.66,Default,,0,0,0,,Okay, okay.
+Dialogue: 0,0:05:30.74,0:05:32.10,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:05:32.18,0:05:33.90,Default,,0,0,0,,But maybe there's another way.
+Dialogue: 0,0:05:33.98,0:05:37.38,Default,,0,0,0,,The first people to learn from the dragons\Nwere the ancient Sun Warriors.
+Dialogue: 0,0:05:37.94,0:05:40.26,Default,,0,0,0,,Sun warriors?
+Dialogue: 0,0:05:40.34,0:05:42.50,Default,,0,0,0,,Well, I know they weren't around\Nwhen I was a kid.
+Dialogue: 0,0:05:42.58,0:05:45.34,Default,,0,0,0,,No, they died off\Nthousands of years ago.
+Dialogue: 0,0:05:45.90,0:05:49.50,Default,,0,0,0,,But their civilization wasn't too far\Nfrom where we are now.
+Dialogue: 0,0:05:49.58,0:05:52.02,Default,,0,0,0,,Maybe we can learn\Nby poking around the ruins.
+Dialogue: 0,0:05:52.10,0:05:53.90,Default,,0,0,0,,It's like the monks used to tell me.
+Dialogue: 0,0:05:54.34,0:05:57.26,Default,,0,0,0,,Sometimes, the shadows of the past\Ncan be felt by the present.
+Dialogue: 0,0:05:57.34,0:05:58.90,Default,,0,0,0,,So what?
+Dialogue: 0,0:05:58.98,0:06:01.74,Default,,0,0,0,,Maybe you'll pick up some\Nsuper old Sun Warrior energy
+Dialogue: 0,0:06:01.82,0:06:03.94,Default,,0,0,0,,just by standing where they stood\N1,000 years ago?
+Dialogue: 0,0:06:04.02,0:06:05.42,Default,,0,0,0,,More or less.
+Dialogue: 0,0:06:05.50,0:06:09.86,Default,,0,0,0,,Either I find a new way to firebend,\Nor the Avatar has to find a new teacher.
+Dialogue: 0,0:06:19.30,0:06:20.90,Default,,0,0,0,,We've been riding for hours.
+Dialogue: 0,0:06:20.98,0:06:23.54,Default,,0,0,0,,I don't know why, but I thought\Nthis thing would be a lot faster.
+Dialogue: 0,0:06:25.42,0:06:26.94,Default,,0,0,0,,Appa's right, Zuko.
+Dialogue: 0,0:06:27.02,0:06:29.82,Default,,0,0,0,,In our group, typically we start out our\Nmissions with a more upbeat attitude.
+Dialogue: 0,0:06:30.26,0:06:31.86,Default,,0,0,0,,I can't believe this.
+Dialogue: 0,0:06:32.06,0:06:33.10,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:06:33.18,0:06:34.18,Default,,0,0,0,,You'll get the hang of it.
+Dialogue: 0,0:06:41.66,0:06:42.90,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:06:46.90,0:06:48.42,Default,,0,0,0,,Even though\Nthese buildings are ancient
+Dialogue: 0,0:06:48.50,0:06:50.74,Default,,0,0,0,,there's something eerily\Nfamiliar about them.
+Dialogue: 0,0:06:51.10,0:06:54.18,Default,,0,0,0,,I can tell the fire sages' temples are\Nsomehow descended from these.
+Dialogue: 0,0:06:54.38,0:06:57.02,Default,,0,0,0,,Okay, we've learned something\Nabout architecture.
+Dialogue: 0,0:06:57.34,0:06:59.78,Default,,0,0,0,,Hopefully, we'll learn something about\Nfirebending too.
+Dialogue: 0,0:06:59.90,0:07:01.30,Default,,0,0,0,,The past can be a great teacher.
+Dialogue: 0,0:07:08.02,0:07:11.10,Default,,0,0,0,,Zuko, I think the past\Nis trying to kill me.
+Dialogue: 0,0:07:11.18,0:07:12.46,Default,,0,0,0,,I can't believe it.
+Dialogue: 0,0:07:12.54,0:07:15.26,Default,,0,0,0,,This booby trap must be centuries old,\Nand it still works.
+Dialogue: 0,0:07:15.70,0:07:17.22,Default,,0,0,0,,There's probably a lot more.
+Dialogue: 0,0:07:17.30,0:07:19.14,Default,,0,0,0,,Maybe this means we shouldn't be here.
+Dialogue: 0,0:07:23.70,0:07:25.70,Default,,0,0,0,,Where's that upbeat attitude\Nyou were talking about?
+Dialogue: 0,0:07:26.46,0:07:30.46,Default,,0,0,0,,Besides, people don't make traps unless\Nthey've got something worth protecting.
+Dialogue: 0,0:07:32.94,0:07:33.94,Default,,0,0,0,,Look.
+Dialogue: 0,0:07:34.02,0:07:35.38,Default,,0,0,0,,This seems promising.
+Dialogue: 0,0:07:35.46,0:07:39.30,Default,,0,0,0,,Though I'm not sure this tells us\Nabout the original source of firebending.
+Dialogue: 0,0:07:40.06,0:07:41.58,Default,,0,0,0,,They look pretty angry to me.
+Dialogue: 0,0:07:41.66,0:07:44.06,Default,,0,0,0,,I thought the dragons were\Nfriends with the Sun Warriors.
+Dialogue: 0,0:07:44.14,0:07:45.94,Default,,0,0,0,,Well, they had\Na funny way of showing it.
+Dialogue: 0,0:07:50.10,0:07:53.58,Default,,0,0,0,,Zuko, something happened\Nto the dragons in the last 100 years.
+Dialogue: 0,0:07:54.30,0:07:55.62,Default,,0,0,0,,Something you're not telling me.
+Dialogue: 0,0:07:55.94,0:07:58.42,Default,,0,0,0,,My great-grandfather Sozin happened.
+Dialogue: 0,0:07:59.26,0:08:01.90,Default,,0,0,0,,He started the tradition\Nof hunting dragons for glory.
+Dialogue: 0,0:08:01.98,0:08:03.62,Default,,0,0,0,,They were the ultimate firebenders.
+Dialogue: 0,0:08:03.74,0:08:07.26,Default,,0,0,0,,And if you could conquer one, your\Nfirebending talents would become legendary
+Dialogue: 0,0:08:07.34,0:08:09.62,Default,,0,0,0,,and you'd earn the honorary title, dragon.
+Dialogue: 0,0:08:10.54,0:08:15.94,Default,,0,0,0,,The last great dragon was conquered\Nlong before I was born, by my uncle.
+Dialogue: 0,0:08:16.78,0:08:21.14,Default,,0,0,0,,But I thought your uncle was,\NI don't know, good?
+Dialogue: 0,0:08:21.42,0:08:23.22,Default,,0,0,0,,He had a complicated past.
+Dialogue: 0,0:08:24.06,0:08:25.58,Default,,0,0,0,,Family tradition, I guess.
+Dialogue: 0,0:08:27.14,0:08:28.18,Default,,0,0,0,,Let's just move on.
+Dialogue: 0,0:08:39.14,0:08:40.18,Default,,0,0,0,,It's locked up.
+Dialogue: 0,0:08:42.66,0:08:43.82,Default,,0,0,0,,Wait.
+Dialogue: 0,0:08:44.74,0:08:47.30,Default,,0,0,0,,It's a celestial calendar.
+Dialogue: 0,0:08:47.38,0:08:50.54,Default,,0,0,0,,Just like the fire sages\Nhave in their temples.
+Dialogue: 0,0:08:50.62,0:08:52.34,Default,,0,0,0,,I bet that sun stone opens the door
+Dialogue: 0,0:08:52.42,0:08:55.86,Default,,0,0,0,,but only when sunlight hits it\Nat just the right angle on the solstice.
+Dialogue: 0,0:08:55.94,0:08:57.22,Default,,0,0,0,,Monkey feathers.
+Dialogue: 0,0:08:57.54,0:08:58.82,Default,,0,0,0,,The solstice again.
+Dialogue: 0,0:08:58.90,0:09:00.38,Default,,0,0,0,,We can't wait here that long.
+Dialogue: 0,0:09:00.54,0:09:02.02,Default,,0,0,0,,No, we can't.
+Dialogue: 0,0:09:02.10,0:09:03.90,Default,,0,0,0,,But we might be able to speed time up.
+Dialogue: 0,0:09:04.50,0:09:06.66,Default,,0,0,0,,Let's see if we can outsmart\Nthe sun stone.
+Dialogue: 0,0:09:11.14,0:09:12.46,Default,,0,0,0,,Nothing's happening.
+Dialogue: 0,0:09:12.54,0:09:13.66,Default,,0,0,0,,Come on.
+Dialogue: 0,0:09:18.58,0:09:21.58,Default,,0,0,0,,You know, Zuko, I don't care what everyone\Nelse says about you.
+Dialogue: 0,0:09:21.86,0:09:22.98,Default,,0,0,0,,You're pretty smart.
+Dialogue: 0,0:09:29.74,0:09:30.78,Default,,0,0,0,,Relax.
+Dialogue: 0,0:09:30.86,0:09:32.26,Default,,0,0,0,,They're just statues.
+Dialogue: 0,0:09:39.34,0:09:42.38,Default,,0,0,0,,It says this is something\Ncalled the Dancing Dragon.
+Dialogue: 0,0:09:53.46,0:09:54.98,Default,,0,0,0,,Zuko, get over here.
+Dialogue: 0,0:09:55.06,0:09:56.26,Default,,0,0,0,,I want you to dance with me.
+Dialogue: 0,0:09:56.34,0:09:58.22,Default,,0,0,0,,-What?\N-Just do it.
+Dialogue: 0,0:10:00.70,0:10:02.38,Default,,0,0,0,,Let's follow the steps of the statues.
+Dialogue: 0,0:10:06.70,0:10:07.98,Default,,0,0,0,,Don't you see?
+Dialogue: 0,0:10:08.06,0:10:09.34,Default,,0,0,0,,These aren't dance moves.
+Dialogue: 0,0:10:09.42,0:10:11.10,Default,,0,0,0,,These statues are giving us a lesson.
+Dialogue: 0,0:10:11.42,0:10:15.30,Default,,0,0,0,,I think this is some kind\Nof Sun Warrior firebending form.
+Dialogue: 0,0:10:15.38,0:10:17.58,Default,,0,0,0,,This better teach us some\Nreally good firebending.
+Dialogue: 0,0:10:25.30,0:10:26.78,Default,,0,0,0,,Hooray!
+Dialogue: 0,0:10:26.86,0:10:27.98,Default,,0,0,0,,Wait.
+Dialogue: 0,0:10:28.06,0:10:30.22,Default,,0,0,0,,What exactly is that?
+Dialogue: 0,0:10:30.30,0:10:31.98,Default,,0,0,0,,It's some kind of mystical gemstone.
+Dialogue: 0,0:10:32.06,0:10:33.34,Default,,0,0,0,,Well, don't touch it.
+Dialogue: 0,0:10:33.42,0:10:34.50,Default,,0,0,0,,Why not?
+Dialogue: 0,0:10:34.58,0:10:36.62,Default,,0,0,0,,Remember what happened out there\Nwith those spikes?
+Dialogue: 0,0:10:36.70,0:10:40.70,Default,,0,0,0,,I'm just very suspicious of giant,\Nglowing gems sitting on pedestals.
+Dialogue: 0,0:10:41.82,0:10:44.62,Default,,0,0,0,,It feels almost alive.
+Dialogue: 0,0:10:48.42,0:10:50.30,Default,,0,0,0,,No, it's another trap.
+Dialogue: 0,0:10:53.86,0:10:55.10,Default,,0,0,0,,I can't pull free.
+Dialogue: 0,0:10:55.18,0:10:56.78,Default,,0,0,0,,It's like some kind of glue.
+Dialogue: 0,0:11:14.06,0:11:15.98,Default,,0,0,0,,I can't move.
+Dialogue: 0,0:11:16.06,0:11:17.30,Default,,0,0,0,,Zuko, do something.
+Dialogue: 0,0:11:17.38,0:11:18.66,Default,,0,0,0,,Me?
+Dialogue: 0,0:11:18.74,0:11:20.06,Default,,0,0,0,,I can't move either.
+Dialogue: 0,0:11:25.46,0:11:27.02,Default,,0,0,0,,It stopped.
+Dialogue: 0,0:11:27.10,0:11:28.70,Default,,0,0,0,,At least we have air.
+Dialogue: 0,0:11:28.78,0:11:31.54,Default,,0,0,0,,Maybe if we stay calm,\Nwe can figure a way out of this.
+Dialogue: 0,0:11:37.30,0:11:41.10,Default,,0,0,0,,You had to pick up\Nthe glowing egg, didn't you?
+Dialogue: 0,0:11:41.58,0:11:43.34,Default,,0,0,0,,At least I made\Nsomething happen.
+Dialogue: 0,0:11:43.42,0:11:45.78,Default,,0,0,0,,If it were up to you, we'd never\Nhave made it past the courtyard.
+Dialogue: 0,0:11:45.86,0:11:47.38,Default,,0,0,0,,Help!
+Dialogue: 0,0:11:48.02,0:11:49.86,Default,,0,0,0,,Who are you yelling to?
+Dialogue: 0,0:11:49.94,0:11:51.46,Default,,0,0,0,,Nobody's lived here for centuries.
+Dialogue: 0,0:11:51.54,0:11:54.22,Default,,0,0,0,,Well, what do you think we should do?
+Dialogue: 0,0:11:55.06,0:11:57.14,Default,,0,0,0,,Think about our place in the universe?
+Dialogue: 0,0:12:02.66,0:12:03.78,Default,,0,0,0,,Who is down there?
+Dialogue: 0,0:12:16.74,0:12:20.74,Default,,0,0,0,,For trying to take our sun stone,\Nyou must be severely punished.
+Dialogue: 0,0:12:20.82,0:12:22.98,Default,,0,0,0,,We didn't come here\Nto take your sun stone.
+Dialogue: 0,0:12:23.06,0:12:25.86,Default,,0,0,0,,We came here to find the\Nancient origin of all firebending.
+Dialogue: 0,0:12:26.46,0:12:27.98,Default,,0,0,0,,Yeah, right.
+Dialogue: 0,0:12:28.06,0:12:31.34,Default,,0,0,0,,They are obviously thieves,\Nhere to steal Sun Warrior treasures.
+Dialogue: 0,0:12:31.42,0:12:32.74,Default,,0,0,0,,Please.
+Dialogue: 0,0:12:32.82,0:12:36.50,Default,,0,0,0,,I don't normally play this card,\Nbut I'm the Avatar.
+Dialogue: 0,0:12:41.02,0:12:42.50,Default,,0,0,0,,Just hear us out.
+Dialogue: 0,0:12:42.58,0:12:46.66,Default,,0,0,0,,My name is Zuko,\NCrown Prince of the Fire Nation.
+Dialogue: 0,0:12:46.74,0:12:48.26,Default,,0,0,0,,Or at least, I used to be.
+Dialogue: 0,0:12:48.34,0:12:51.06,Default,,0,0,0,,I know my people have distorted\Nthe ways of firebending,
+Dialogue: 0,0:12:51.14,0:12:53.10,Default,,0,0,0,,to be fueled\Nby anger and rage.
+Dialogue: 0,0:12:53.18,0:12:56.78,Default,,0,0,0,,But now I want to learn the true way,\Nthe original way.
+Dialogue: 0,0:12:57.30,0:12:58.58,Default,,0,0,0,,When we came here, I never imagined
+Dialogue: 0,0:12:58.66,0:13:01.66,Default,,0,0,0,,the Sun Warrior civilization\Nwas secretly alive.
+Dialogue: 0,0:13:01.74,0:13:04.14,Default,,0,0,0,,I am truly humbled to be in your presence.
+Dialogue: 0,0:13:04.82,0:13:06.66,Default,,0,0,0,,Please, teach us.
+Dialogue: 0,0:13:07.78,0:13:10.50,Default,,0,0,0,,If you wish to learn the ways of the sun
+Dialogue: 0,0:13:10.58,0:13:14.14,Default,,0,0,0,,you must learn them from\Nthe masters Ran and Shao.
+Dialogue: 0,0:13:14.58,0:13:16.06,Default,,0,0,0,,Ran and Shao?
+Dialogue: 0,0:13:16.14,0:13:17.30,Default,,0,0,0,,There are two of them?
+Dialogue: 0,0:13:17.38,0:13:21.26,Default,,0,0,0,,When you present yourselves\Nto them, they will examine you.
+Dialogue: 0,0:13:21.34,0:13:25.62,Default,,0,0,0,,They'll read your hearts,\Nyour souls, and your ancestry.
+Dialogue: 0,0:13:25.70,0:13:27.98,Default,,0,0,0,,If they deem you worthy,\Nthey'll teach you.
+Dialogue: 0,0:13:28.06,0:13:32.66,Default,,0,0,0,,If they don't, you'll be\Ndestroyed on the spot.
+Dialogue: 0,0:13:42.18,0:13:44.42,Default,,0,0,0,,If you're going to see the masters,
+Dialogue: 0,0:13:44.50,0:13:48.02,Default,,0,0,0,,you must bring them a piece\Nof the eternal flame.
+Dialogue: 0,0:13:48.58,0:13:52.50,Default,,0,0,0,,This fire is the very first one.
+Dialogue: 0,0:13:52.58,0:13:55.02,Default,,0,0,0,,It was given to man by the dragons.
+Dialogue: 0,0:13:55.10,0:13:58.06,Default,,0,0,0,,We have kept it going\Nfor thousands of years.
+Dialogue: 0,0:13:58.14,0:13:59.82,Default,,0,0,0,,I don't believe it.
+Dialogue: 0,0:14:00.02,0:14:03.10,Default,,0,0,0,,You will each take\Na piece of it to the masters
+Dialogue: 0,0:14:03.18,0:14:07.38,Default,,0,0,0,,to show your commitment to\Nthe sacred art of firebending.
+Dialogue: 0,0:14:07.98,0:14:10.10,Default,,0,0,0,,Um, Mister Sun Chief, sir?
+Dialogue: 0,0:14:10.18,0:14:12.74,Default,,0,0,0,,Yeah, I'm not a firebender yet.
+Dialogue: 0,0:14:12.82,0:14:15.26,Default,,0,0,0,,Couldn't my friend here\Ncarry my fire for me?
+Dialogue: 0,0:14:15.34,0:14:16.42,Default,,0,0,0,,No.
+Dialogue: 0,0:14:20.94,0:14:26.18,Default,,0,0,0,,This ritual illustrates\Nthe essence of Sun Warrior philosophy.
+Dialogue: 0,0:14:26.58,0:14:28.86,Default,,0,0,0,,You must maintain a constant heat.
+Dialogue: 0,0:14:28.94,0:14:32.30,Default,,0,0,0,,The flame will go out\Nif you make it too small.
+Dialogue: 0,0:14:32.38,0:14:35.58,Default,,0,0,0,,Make it too big,\Nand you might lose control.
+Dialogue: 0,0:14:38.50,0:14:40.02,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:14:40.10,0:14:42.06,Default,,0,0,0,,I'm just a little nervous.
+Dialogue: 0,0:14:43.66,0:14:45.86,Default,,0,0,0,,It's like a little heartbeat.
+Dialogue: 0,0:14:45.94,0:14:49.94,Default,,0,0,0,,Fire is life, not just destruction.
+Dialogue: 0,0:14:50.02,0:14:52.70,Default,,0,0,0,,You will take your flames up there.
+Dialogue: 0,0:14:52.78,0:14:56.18,Default,,0,0,0,,The cave of the masters\Nis beneath that rock.
+Dialogue: 0,0:15:05.38,0:15:06.54,Default,,0,0,0,,Hurry up.
+Dialogue: 0,0:15:06.62,0:15:07.70,Default,,0,0,0,,I can't.
+Dialogue: 0,0:15:07.78,0:15:09.42,Default,,0,0,0,,If I walk too fast, my flame'll go out.
+Dialogue: 0,0:15:09.50,0:15:11.78,Default,,0,0,0,,Your flame's gonna go out\Nbecause it's too small.
+Dialogue: 0,0:15:12.02,0:15:13.18,Default,,0,0,0,,You're too timid.
+Dialogue: 0,0:15:13.26,0:15:14.34,Default,,0,0,0,,Give it more juice.
+Dialogue: 0,0:15:14.42,0:15:16.06,Default,,0,0,0,,But what if I can't control it?
+Dialogue: 0,0:15:16.14,0:15:17.18,Default,,0,0,0,,You can do it.
+Dialogue: 0,0:15:17.26,0:15:18.22,Default,,0,0,0,,I know you can.
+Dialogue: 0,0:15:18.30,0:15:19.74,Default,,0,0,0,,You're a talented kid.
+Dialogue: 0,0:15:32.74,0:15:38.70,Default,,0,0,0,,Facing the judgment of the firebending\Nmasters will be very dangerous for you.
+Dialogue: 0,0:15:38.78,0:15:43.54,Default,,0,0,0,,Your ancestors are directly responsible\Nfor the dragons' disappearance.
+Dialogue: 0,0:15:44.18,0:15:47.58,Default,,0,0,0,,The masters might not be\Nso happy to see you.
+Dialogue: 0,0:15:47.66,0:15:49.54,Default,,0,0,0,,I know I wouldn't be.
+Dialogue: 0,0:15:49.62,0:15:51.50,Default,,0,0,0,,But once they find out I'm the Avatar...
+Dialogue: 0,0:15:51.66,0:15:53.90,Default,,0,0,0,,Have you forgotten that you vanished
+Dialogue: 0,0:15:53.98,0:15:56.90,Default,,0,0,0,,allowing the Fire Nation\Nto wreak havoc on the world?
+Dialogue: 0,0:15:56.98,0:16:00.38,Default,,0,0,0,,The decline of the dragons\Nis your burden too.
+Dialogue: 0,0:16:12.06,0:16:14.02,Default,,0,0,0,,We could turn back now.
+Dialogue: 0,0:16:14.10,0:16:16.58,Default,,0,0,0,,We've already learned more\Nabout fire than we'd hoped.
+Dialogue: 0,0:16:17.78,0:16:19.86,Default,,0,0,0,,No, we're seeing through to the end.
+Dialogue: 0,0:16:19.94,0:16:23.22,Default,,0,0,0,,We're gonna meet these masters\Nand find out what's so great about them.
+Dialogue: 0,0:16:23.30,0:16:25.94,Default,,0,0,0,,What if they judge us and attack us?
+Dialogue: 0,0:16:26.02,0:16:27.94,Default,,0,0,0,,Well, we're the fire prince\Nand the Avatar.
+Dialogue: 0,0:16:28.02,0:16:30.66,Default,,0,0,0,,I think we could take these guys in\Na fight, whoever they are.
+Dialogue: 0,0:16:36.98,0:16:38.30,Default,,0,0,0,,Bring 'em out.
+Dialogue: 0,0:16:38.38,0:16:40.06,Default,,0,0,0,,Chanters!
+Dialogue: 0,0:17:23.66,0:17:29.14,Default,,0,0,0,,Those who wish to meet the masters\NRan and Shao will now present their fire.
+Dialogue: 0,0:17:33.62,0:17:35.70,Default,,0,0,0,,Sound the call.
+Dialogue: 0,0:17:43.38,0:17:44.46,Default,,0,0,0,,What's happening?
+Dialogue: 0,0:17:49.98,0:17:51.30,Default,,0,0,0,,Zuko, my fire went out.
+Dialogue: 0,0:17:51.38,0:17:52.46,Default,,0,0,0,,What do you want me to do?
+Dialogue: 0,0:17:52.54,0:17:53.50,Default,,0,0,0,,Give me some of yours.
+Dialogue: 0,0:17:54.90,0:17:56.46,Default,,0,0,0,,-No, just make your own.\N-I can't.
+Dialogue: 0,0:17:57.58,0:17:59.38,Default,,0,0,0,,Get some from one of those warriors.\NHurry.
+Dialogue: 0,0:17:59.54,0:18:00.94,Default,,0,0,0,,Stop cheating off me.
+Dialogue: 0,0:18:01.18,0:18:02.42,Default,,0,0,0,,Quit being stingy.
+Dialogue: 0,0:18:27.94,0:18:29.30,Default,,0,0,0,,These are the masters.
+Dialogue: 0,0:18:29.38,0:18:31.26,Default,,0,0,0,,You still think we can take 'em?
+Dialogue: 0,0:18:31.34,0:18:32.42,Default,,0,0,0,,Shh.
+Dialogue: 0,0:18:32.50,0:18:33.62,Default,,0,0,0,,I never said that.
+Dialogue: 0,0:18:39.78,0:18:41.58,Default,,0,0,0,,Here it comes.
+Dialogue: 0,0:18:41.66,0:18:42.82,Default,,0,0,0,,Any moment now.
+Dialogue: 0,0:18:42.90,0:18:44.26,Default,,0,0,0,,Dinner for the masters.
+Dialogue: 0,0:18:44.34,0:18:45.30,Default,,0,0,0,,Quiet, Ham Ghao.
+Dialogue: 0,0:18:45.38,0:18:46.54,Default,,0,0,0,,What?
+Dialogue: 0,0:18:46.62,0:18:47.90,Default,,0,0,0,,Everyone's thinking it.
+Dialogue: 0,0:18:55.90,0:18:59.58,Default,,0,0,0,,Zuko, I think we're supposed to\Ndo the dragon dance with them.
+Dialogue: 0,0:18:59.70,0:19:01.02,Default,,0,0,0,,What?
+Dialogue: 0,0:19:01.10,0:19:03.78,Default,,0,0,0,,What about this situation makes you think\Nthey want us to dance?
+Dialogue: 0,0:19:03.86,0:19:06.54,Default,,0,0,0,,Well, I think they want us\Nto do something.
+Dialogue: 0,0:19:07.18,0:19:08.98,Default,,0,0,0,,Let's just try it.
+Dialogue: 0,0:19:09.06,0:19:10.06,Default,,0,0,0,,Fine.
+Dialogue: 0,0:19:35.02,0:19:36.74,Default,,0,0,0,,Judgment time.
+Dialogue: 0,0:20:00.86,0:20:02.26,Default,,0,0,0,,I understand.
+Dialogue: 0,0:20:22.74,0:20:24.54,Default,,0,0,0,,Their fire was beautiful.
+Dialogue: 0,0:20:24.70,0:20:28.02,Default,,0,0,0,,I saw so many colors,\Ncolors I've never imagined.
+Dialogue: 0,0:20:28.10,0:20:29.78,Default,,0,0,0,,Like firebending harmony.
+Dialogue: 0,0:20:29.86,0:20:31.14,Default,,0,0,0,,Yes.
+Dialogue: 0,0:20:31.82,0:20:36.70,Default,,0,0,0,,They judged you, and gave you visions of\Nthe meaning of firebending.
+Dialogue: 0,0:20:37.18,0:20:39.46,Default,,0,0,0,,I can't believe there are\Nstill living dragons
+Dialogue: 0,0:20:39.54,0:20:42.50,Default,,0,0,0,,My uncle Iroh said he faced\Nthe last dragon and killed it.
+Dialogue: 0,0:20:42.58,0:20:44.26,Default,,0,0,0,,So your uncle lied.
+Dialogue: 0,0:20:44.34,0:20:47.46,Default,,0,0,0,,Actually, it wasn't a total lie.
+Dialogue: 0,0:20:47.54,0:20:50.78,Default,,0,0,0,,Iroh was the last outsider\Nto face the masters.
+Dialogue: 0,0:20:50.86,0:20:55.86,Default,,0,0,0,,They deemed him worthy\Nand passed the secret on to him as well.
+Dialogue: 0,0:20:56.62,0:21:00.14,Default,,0,0,0,,He must've lied to protect them,\Nso no one else would hunt them.
+Dialogue: 0,0:21:00.86,0:21:04.62,Default,,0,0,0,,All this time, I thought\Nfirebending was destruction.
+Dialogue: 0,0:21:04.90,0:21:08.54,Default,,0,0,0,,Since I hurt Katara,\NI've been too afraid and hesitant
+Dialogue: 0,0:21:08.74,0:21:10.82,Default,,0,0,0,,But now I know what it really is.
+Dialogue: 0,0:21:10.90,0:21:13.10,Default,,0,0,0,,It's energy, and life.
+Dialogue: 0,0:21:13.46,0:21:14.50,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:21:14.58,0:21:16.78,Default,,0,0,0,,It's like the sun, but inside of you.
+Dialogue: 0,0:21:16.86,0:21:18.38,Default,,0,0,0,,Do you guys realize this?
+Dialogue: 0,0:21:18.46,0:21:24.26,Default,,0,0,0,,Well, our civilization is called\Nthe Sun Warriors, so yeah.
+Dialogue: 0,0:21:24.34,0:21:26.90,Default,,0,0,0,,That's why my firebending\Nwas so weak before,
+Dialogue: 0,0:21:26.98,0:21:30.42,Default,,0,0,0,,because for so many years,\Nhunting you was my drive.
+Dialogue: 0,0:21:30.50,0:21:32.30,Default,,0,0,0,,It was my purpose.
+Dialogue: 0,0:21:32.38,0:21:35.86,Default,,0,0,0,,So when I joined you,\NI lost sight of my inner fire.
+Dialogue: 0,0:21:36.30,0:21:38.90,Default,,0,0,0,,But now, I have a new drive.
+Dialogue: 0,0:21:38.98,0:21:42.78,Default,,0,0,0,,I have to help you defeat my father\Nand restore balance to the world.
+Dialogue: 0,0:21:53.38,0:21:58.74,Default,,0,0,0,,Now that you have learned the secrets\Nand you know about our tribe's existence,
+Dialogue: 0,0:21:59.58,0:22:04.18,Default,,0,0,0,,we have no choice but to\Nimprison you here forever.
+Dialogue: 0,0:22:05.78,0:22:07.86,Default,,0,0,0,,Just kidding.
+Dialogue: 0,0:22:08.46,0:22:11.06,Default,,0,0,0,,But seriously, don't tell anyone.
+Dialogue: 0,0:22:13.10,0:22:17.90,Default,,0,0,0,,With this technique the dragons\Nshowed us, Zuko and I will be unstoppable.
+Dialogue: 0,0:22:22.62,0:22:24.62,Default,,0,0,0,,Yeah, that's a great\Ndance you two learned there.
+Dialogue: 0,0:22:24.82,0:22:26.06,Default,,0,0,0,,It's not a dance.
+Dialogue: 0,0:22:26.14,0:22:27.38,Default,,0,0,0,,It's a firebending form.
+Dialogue: 0,0:22:27.70,0:22:30.70,Default,,0,0,0,,We'll just tap dance our way\Nto victory over the Fire Lord.
+Dialogue: 0,0:22:30.78,0:22:33.98,Default,,0,0,0,,It's a sacred form that happens to be\Nthousands of years old.
+Dialogue: 0,0:22:34.46,0:22:35.58,Default,,0,0,0,,Yeah?
+Dialogue: 0,0:22:35.66,0:22:37.18,Default,,0,0,0,,What's your little form called?
+Dialogue: 0,0:22:38.14,0:22:39.82,Default,,0,0,0,,The Dancing Dragon.
